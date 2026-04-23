@@ -215,6 +215,25 @@ const surveys: Survey[] = [
     { id: 'q1', text: '¿En qué idioma prefieres la atención?', type: 'single-choice', options: ['Español', 'Inglés', 'Portugués', 'Francés'] },
     { id: 'q2', text: '¿Te gustaría recibir información en otro idioma?', type: 'boolean' },
     { id: 'q3', text: '¿Qué mejorarías?', type: 'open' }
+  ] },
+  { id: '24', title: 'Registro de eventos y disponibilidad', date: '2025-07-24', questions: [
+    { id: 'q1', text: '¿Cuál es tu fecha de nacimiento?', type: 'date', required: true },
+    { id: 'q2', text: '¿A partir de qué fecha estarías disponible para participar?', type: 'date', required: true },
+    { id: 'q3', text: '¿Tienes alguna restricción de fechas que debamos considerar?', type: 'open' }
+  ] },
+  { id: '25', title: 'Prueba de nuevos tipos de pregunta', date: '2025-07-25', questions: [
+    { id: 'q1', text: '¿Qué nivel de estrés sientes en el trabajo? (1 = bajo, 10 = alto)', type: 'slider', min: 1, max: 10 },
+    { id: 'q2', text: '¿Qué tan probable es que recomiendes esta empresa? (0 = nada, 10 = seguro)', type: 'linear-scale', min: 0, max: 10 },
+    { id: 'q3', text: '¿Cuál es tu área de trabajo?', type: 'dropdown', options: ['Tecnología', 'Marketing', 'Ventas', 'Recursos Humanos', 'Finanzas', 'Operaciones'] },
+    { id: 'q4', text: '¿Qué mejorarías en tu entorno laboral?', type: 'open' }
+  ] },
+  { id: '26', title: 'Prueba: number, time, ranking y matrix', date: '2025-07-26', questions: [
+    { id: 'q1', text: 'Ingresa tu edad', type: 'number', min: 1, max: 120, required: true },
+    { id: 'q2', text: '¿A qué hora prefieres ser contactado?', type: 'time', required: true },
+    { id: 'q3', text: 'Ordena estos factores por importancia (1 = más importante)', type: 'ranking', options: ['Precio', 'Calidad', 'Velocidad', 'Soporte'] },
+    { id: 'q4', text: 'Valora nuestros departamentos', type: 'matrix',
+      rows: ['Atención al cliente', 'Plataforma web', 'Precios'],
+      cols: ['Muy malo', 'Malo', 'Regular', 'Bueno', 'Excelente'] }
   ] }
 ];
 

@@ -3,16 +3,18 @@ import { persist } from "zustand/middleware";
 
 export interface Answer {
   surveyId: string;
-  answers: Record<string, string | string[] | number | boolean>;
+  answers: Record<string, string | string[] | number | boolean | Record<string, string>>;
   completed: boolean;
 }
+
+export type AnswerValue = string | string[] | number | boolean | Record<string, string>;
 
 export interface SurveyAnswersState {
   answers: Record<string, Answer>;
   setAnswer: (
     surveyId: string,
     questionId: string,
-    value: string | string[] | number | boolean
+    value: AnswerValue
   ) => void;
   markCompleted: (surveyId: string) => void;
   clearAnswers: (surveyId: string) => void;
@@ -25,7 +27,7 @@ export const useSurveyAnswers = create<SurveyAnswersState>()(
       setAnswer: (
         surveyId: string,
         questionId: string,
-        value: string | string[] | number | boolean
+        value: AnswerValue
       ) =>
         set((state) => {
           const survey = state.answers[surveyId] || {

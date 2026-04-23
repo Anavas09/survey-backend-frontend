@@ -30,7 +30,7 @@ const SurveyList: React.FC = () => {
                 primary={survey.title}
                 secondary={formatSurveyDate(survey.date)}
                 slotProps={{
-                  primary: { fontWeight: selectedId === survey.id ? 'bold' : 'normal' },
+                  primary: { sx: { fontWeight: selectedId === survey.id ? 'bold' : 'normal' } },
                 }}
                 //primaryTypographyProps={{ fontWeight: selectedId === survey.id ? 'bold' : 'normal' }}
               />

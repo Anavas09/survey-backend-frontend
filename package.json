@@ -1,0 +1,9 @@
+{
+  "name": "encuestas-modernas-2025",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "typescript": "~6.0.3"
+  }
+}
